@@ -1,0 +1,5 @@
+nbtlib
+gzip
+io
+numpy
+tkinter
